@@ -1,0 +1,103 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #1e293b;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+  flex-shrink: 0;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  padding: 0 24px 16px;
+  border-bottom: 1px solid #334155;
+  color: #f1f5f9;
+}
+
+.saldoBadge {
+  margin: 12px 16px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-bottom: 1px solid #334155;
+  padding-bottom: 16px;
+}
+
+.saldoPos {
+  background-color: rgba(22, 163, 74, 0.15);
+}
+
+.saldoNeg {
+  background-color: rgba(220, 38, 38, 0.15);
+}
+
+.saldoLabel {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+}
+
+.saldoValue {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f1f5f9;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+  flex: 1;
+}
+
+.navLink {
+  padding: 10px 24px;
+  font-size: 14px;
+  color: #94a3b8;
+  text-decoration: none;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.navLink:hover {
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+.active {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.logout {
+  margin: 0 16px;
+  padding: 8px;
+  background-color: transparent;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  color: #94a3b8;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.logout:hover {
+  background-color: #334155;
+  color: #f1f5f9;
+}
+
+.main {
+  flex: 1;
+  padding: 32px;
+  background-color: #f8fafc;
+  overflow-y: auto;
+}
